@@ -1,0 +1,21 @@
+#card{
+  display: grid;
+    grid-template-columns: repeat(4,1fr);
+ gap: 20px;
+ padding: 30px;
+ background-color: rgb(215, 246, 169);
+ 
+}
+
+
+#singlecard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    gap: 30px;
+    margin: 10px;
+    background-color: lightblue;
+
+}
+
